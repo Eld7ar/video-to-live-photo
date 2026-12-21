@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-to-live-photo"
+version = "0.1.0"
+description = "Local desktop converter from video to Apple Live Photo pair"
+requires-python = ">=3.12"
+dependencies = [
+  "Pillow>=11.1.0",
+  "pillow-heif>=1.7.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

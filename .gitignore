@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Local outputs and media
+output/*
+!output/.gitkeep
+samples/*
+!samples/.gitkeep
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.heic
+*.HEIC
+*.jpg
+*.JPG
+*.zip
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
